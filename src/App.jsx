@@ -10,6 +10,13 @@ import Lesson5Conditional from './lessons/Lesson5Conditional'
 import Lesson6Lists from './lessons/Lesson6Lists'
 import Lesson7UseEffect from './lessons/Lesson7UseEffect'
 import Lesson8Forms from './lessons/Lesson8Forms'
+import Lesson9UseReducer from './lessons/Lesson9UseReducer'
+import Lesson10UseContext from './lessons/Lesson10UseContext'
+import Lesson11UseRef from './lessons/Lesson11UseRef'
+import Lesson12Performance from './lessons/Lesson12Performance'
+import Lesson13Concurrent from './lessons/Lesson13Concurrent'
+import Lesson14OtherHooks from './lessons/Lesson14OtherHooks'
+import Lesson15CustomHooks from './lessons/Lesson15CustomHooks'
 
 const lessons = [
   { id: 1, title: 'Components & JSX', component: Lesson1Components, icon: '🧩' },
@@ -20,6 +27,13 @@ const lessons = [
   { id: 6, title: 'Lists & Keys', component: Lesson6Lists, icon: '📋' },
   { id: 7, title: 'useEffect Hook', component: Lesson7UseEffect, icon: '⚡' },
   { id: 8, title: 'Forms', component: Lesson8Forms, icon: '📝' },
+  { id: 9, title: 'useReducer', component: Lesson9UseReducer, icon: '🔀' },
+  { id: 10, title: 'useContext', component: Lesson10UseContext, icon: '🌐' },
+  { id: 11, title: 'useRef & useImperativeHandle', component: Lesson11UseRef, icon: '📌' },
+  { id: 12, title: 'useMemo & useCallback', component: Lesson12Performance, icon: '🚀' },
+  { id: 13, title: 'useTransition & useDeferredValue', component: Lesson13Concurrent, icon: '⏳' },
+  { id: 14, title: 'Other Built-in Hooks', component: Lesson14OtherHooks, icon: '🧰' },
+  { id: 15, title: 'Custom Hooks', component: Lesson15CustomHooks, icon: '🎣' },
 ]
 
 function App() {
